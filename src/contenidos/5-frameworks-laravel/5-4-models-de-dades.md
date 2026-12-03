@@ -1664,7 +1664,7 @@ class DatabaseSeeder extends Seeder
 
 ## 12. Exercicis
 
-En un document PDF, fes una captura de pantalla de cadascuna de les comprovacions del punt **11.2. Llista de comprovació**. Puja el document a Aules, a la tasca **U5_P5**.
+En un document PDF, fes una captura de pantalla de cadascuna de les comprovacions del punt **11.2. Llista de comprovació**. Puja el document a Aules, a la tasca **U5_P4**.
 
 ## Annex 1. Altres relacions: un a un i molts a molts
 

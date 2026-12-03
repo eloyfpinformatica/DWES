@@ -1555,3 +1555,7 @@ public function boot(): void
 ```
 
 :::
+
+## 11. Exercicis
+
+En un document PDF, fes una captura de pantalla de cadascuna de les comprovacions del punt **11.2. Llista de comprovació**. Puja el document a Aules, a la tasca **U5_P5**.
