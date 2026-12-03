@@ -1662,6 +1662,10 @@ class DatabaseSeeder extends Seeder
 ```
 :::
 
+## 12. Exercicis
+
+En un document PDF, fes una captura de pantalla de cadascuna de les comprovacions del punt **11.2. Llista de comprovació**. Puja el document a Aules, a la tasca **U5_P5**.
+
 ## Annex 1. Altres relacions: un a un i molts a molts
 
 Al bloc 4 hem treballat la relació **d'un a molts**, que és la que usa el nostre projecte. Ací veiem les altres dos relacions bàsiques de les bases de dades relacionals: la d'**un a un** i la de **molts a molts**, esta última amb **atributs pivot**.
